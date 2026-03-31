@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: enrollment-student-service
+  r2dbc:
+    url: r2dbc:h2:mem:///enrollmentdb;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:database/schema.sql
+  h2:
+    console:
+      enabled: true
